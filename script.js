@@ -1,8 +1,8 @@
-// Base de datos simulada de empleados
+// Base de datos de ejemplo: nombres ficticios, no son personas reales
 const EMPLOYEES_DATABASE = [
     {
         id: "EMP001",
-        name: "María González",
+        name: "Enfermera Demo 1",
         position: "Enfermera",
         currentShift: "Mañana",
         area: "Medicina Interna",
@@ -10,7 +10,7 @@ const EMPLOYEES_DATABASE = [
     },
     {
         id: "EMP002",
-        name: "Carlos Rodríguez",
+        name: "Médico Demo 2",
         position: "Médico General",
         currentShift: "Tarde",
         area: "Urgencias",
@@ -18,7 +18,7 @@ const EMPLOYEES_DATABASE = [
     },
     {
         id: "EMP003",
-        name: "Ana López",
+        name: "Técnico Demo 3",
         position: "Técnico de Laboratorio",
         currentShift: "Noche",
         area: "Laboratorio",
@@ -26,7 +26,7 @@ const EMPLOYEES_DATABASE = [
     },
     {
         id: "EMP004",
-        name: "Juan Martínez",
+        name: "Administrativo Demo 4",
         position: "Administrativo",
         currentShift: "Mañana",
         area: "Administración",
@@ -34,7 +34,7 @@ const EMPLOYEES_DATABASE = [
     },
     {
         id: "EMP005",
-        name: "Laura Sánchez",
+        name: "Enfermera Demo 5",
         position: "Enfermera",
         currentShift: "Rotativo",
         area: "Pediatría",
@@ -42,7 +42,7 @@ const EMPLOYEES_DATABASE = [
     },
     {
         id: "EMP006",
-        name: "Pedro Ramírez",
+        name: "Médico Demo 6",
         position: "Médico Cirujano",
         currentShift: "Mañana",
         area: "Cirugía",
@@ -50,7 +50,7 @@ const EMPLOYEES_DATABASE = [
     },
     {
         id: "EMP007",
-        name: "Sofia Torres",
+        name: "Farmacéutica Demo 7",
         position: "Farmacéutica",
         currentShift: "Tarde",
         area: "Farmacia",
@@ -58,7 +58,7 @@ const EMPLOYEES_DATABASE = [
     },
     {
         id: "EMP008",
-        name: "Diego Morales",
+        name: "Auxiliar Demo 8",
         position: "Auxiliar de Enfermería",
         currentShift: "Noche",
         area: "Cuidados Intensivos",

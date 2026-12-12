@@ -4,9 +4,11 @@ Aplicación web para diligenciar y gestionar solicitudes de cambio de turno, con
 buscador de personal, formulario con validación y campos dinámicos, vista previa y
 generación del PDF con espacios de firma y estado de aprobación (aprobado / rechazado).
 
-**El problema real:** en el hospital el formato de cambio de turno se diligenciaba a mano,
-turno por turno, con errores de transcripción y pérdida de solicitudes. Esta herramienta
-lo deja en segundos y con el documento listo para archivar en digital.
+**El problema real:** el formato de cambio de turno se diligenciaba a mano, turno por turno,
+con errores de transcripción y pérdida de solicitudes. Esta herramienta lo deja en segundos
+y con el documento listo para archivar en digital.
+
+![Vista de la aplicación](docs/captura.png)
 
 ## Qué hace
 
@@ -52,9 +54,10 @@ script.js    # lógica de negocio, validaciones y generación del PDF
 
 ## Base de datos de personal
 
-La app trae una base de datos **simulada** con 8 empleados de ejemplo (nombre, ID, cargo,
-área y turno). Para usarla con datos reales, reemplaza el arreglo `empleados` en
-`script.js` por tu fuente de datos (o por una llamada a una API).
+La app trae una base de datos **de ejemplo** con 8 personas ficticias (nombre, ID, cargo,
+área y turno), definida en el arreglo `EMPLOYEES_DATABASE` de `script.js`. No contiene
+datos de personas reales. Para usarla con datos reales, reemplaza ese arreglo por tu fuente
+de datos (o por una llamada a una API).
 
 ## Funcionalidades futuras
 
@@ -73,7 +76,11 @@ La app trae una base de datos **simulada** con 8 empleados de ejemplo (nombre, I
 ## Autor
 
 **Jorge Eliecer Laguna Arenas** — Enfermero profesional con formación en Análisis y
-Desarrollo de Software (SENA, en curso). 20+ años de experiencia clínica hospitalaria.
+Desarrollo de Software (SENA). Más de 20 años de experiencia clínica.
+
+- GitHub: https://github.com/saintJordy
+- Correo: jorgeuke@gmail.com
+- LinkedIn: https://www.linkedin.com/in/jorge-eliecer-laguna-arenas-86876359
 
 Este proyecto nació de una necesidad real del servicio de enfermería: digitalizar un
 formulario que se diligenciaba a mano todos los días.
